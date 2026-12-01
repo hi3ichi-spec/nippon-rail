@@ -1,0 +1,1 @@
+{"type": "module", "scripts": {"test": "node tests/routing.test.js && node tests/rewards.test.js"}}

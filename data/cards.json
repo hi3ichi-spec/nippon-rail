@@ -1,31 +1,3003 @@
 [
   {
+    "id": "local-osaka-1",
+    "name": "うめだ スカイビル",
+    "emoji": "🏞️",
+    "descriptionKana": "おおさかの まちや その ちかくで しられている うめだ スカイビルだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "osaka"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-osaka-2",
+    "name": "HEPの かんらんしゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "おおさかの まちや その ちかくで しられている HEPの かんらんしゃだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "osaka"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
     "id": "27-0",
     "name": "たこやき",
     "emoji": "🐙",
-    "descriptionKana": "おおさかの にんきの たべもの。",
+    "descriptionKana": "おおさかの まちや その ちかくで しられている たこやきだよ。",
     "prefectureCodes": [
       "27"
     ],
-    "stationIds": [],
+    "stationIds": [
+      "osaka"
+    ],
+    "rarity": 3,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shin-1",
+    "name": "しんかんせん",
+    "emoji": "🚄",
+    "descriptionKana": "しんおおさかは しんかんせんに のりかえられる えきだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shin"
+    ],
     "rarity": 1,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "category": "てつどう",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shin-2",
+    "name": "みやはらの でんしゃ",
+    "emoji": "🚆",
+    "descriptionKana": "しんおおさかの ちかくに でんしゃの しゃりょうきちが あるよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shin"
+    ],
+    "rarity": 2,
+    "category": "てつどう",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shin-3",
+    "name": "よどがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "しんおおさかの まちや その ちかくで しられている よどがわだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shin"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ib-1",
+    "name": "そうじじ",
+    "emoji": "🏞️",
+    "descriptionKana": "いばらきの まちや その ちかくで しられている そうじじだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "ib"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ib-2",
+    "name": "かわばた やすなり きねんかん",
+    "emoji": "🏞️",
+    "descriptionKana": "いばらきの まちや その ちかくで しられている かわばた やすなり きねんかんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "ib"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ib-3",
+    "name": "わかぞのの バラ",
+    "emoji": "🌿",
+    "descriptionKana": "いばらきの わかぞのこうえんに さく バラだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "ib"
+    ],
+    "rarity": 3,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.city.ibaraki.osaka.jp/rekishi_bunka_sports/kanko_tokusan_nosan/meisyo/wakazono.html",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tak-1",
+    "name": "いましろづか こふん",
+    "emoji": "🏞️",
+    "descriptionKana": "むかしの おおきな おはかだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "tak"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.citybus.city.takatsuki.osaka.jp/kankou/",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tak-2",
+    "name": "せっつきょう",
+    "emoji": "🏞️",
+    "descriptionKana": "たかつきの まちや その ちかくで しられている せっつきょうだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "tak"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.citybus.city.takatsuki.osaka.jp/kankou/",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tak-3",
+    "name": "あま いせきこうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "たかつきの まちや その ちかくで しられている あま いせきこうえんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "tak"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.citybus.city.takatsuki.osaka.jp/kankou/",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyoto-1",
+    "name": "きょうとタワー",
+    "emoji": "🏞️",
+    "descriptionKana": "きょうとの まちや その ちかくで しられている きょうとタワーだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kyoto"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyoto-2",
+    "name": "とうじ",
+    "emoji": "🏞️",
+    "descriptionKana": "きょうとの まちや その ちかくで しられている とうじだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kyoto"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "26-0",
+    "name": "やつはし",
+    "emoji": "🍘",
+    "descriptionKana": "きょうとの まちや その ちかくで しられている やつはしだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kyoto"
+    ],
+    "rarity": 3,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-yama-1",
+    "name": "びしゃもんどう",
+    "emoji": "🏞️",
+    "descriptionKana": "やましなの まちや その ちかくで しられている びしゃもんどうだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "yama"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-yama-2",
+    "name": "やましな そすい",
+    "emoji": "🏞️",
+    "descriptionKana": "やましなの まちや その ちかくで しられている やましな そすいだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "yama"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-yama-3",
+    "name": "かじゅうじ",
+    "emoji": "🏞️",
+    "descriptionKana": "やましなの まちや その ちかくで しられている かじゅうじだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "yama"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "25-1",
+    "name": "びわこ",
+    "emoji": "🌊",
+    "descriptionKana": "おおつの まちや その ちかくで しられている びわこだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "ot"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ot-2",
+    "name": "みいでら",
+    "emoji": "🏞️",
+    "descriptionKana": "おおつの まちや その ちかくで しられている みいでらだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "ot"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ot-3",
+    "name": "おおつまつり",
+    "emoji": "🏞️",
+    "descriptionKana": "おおつの まちや その ちかくで しられている おおつまつりだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "ot"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kusa-1",
+    "name": "びわこ はくぶつかん",
+    "emoji": "🏞️",
+    "descriptionKana": "くさつの まちや その ちかくで しられている びわこ はくぶつかんだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "kusa"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kusa-2",
+    "name": "くさつじゅく ほんじん",
+    "emoji": "🏞️",
+    "descriptionKana": "くさつの まちや その ちかくで しられている くさつじゅく ほんじんだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "kusa"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kusa-3",
+    "name": "みずのもり",
+    "emoji": "🏞️",
+    "descriptionKana": "くさつの まちや その ちかくで しられている みずのもりだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "kusa"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hiko-1",
+    "name": "ひこねじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "ひこねの まちや その ちかくで しられている ひこねじょうだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "hiko"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hiko-2",
+    "name": "ひこにゃん",
+    "emoji": "🏞️",
+    "descriptionKana": "ひこねの まちや その ちかくで しられている ひこにゃんだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "hiko"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hiko-3",
+    "name": "げんきゅうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "ひこねの まちや その ちかくで しられている げんきゅうえんだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "hiko"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-mai-1",
+    "name": "バイカモ",
+    "emoji": "🌼",
+    "descriptionKana": "きれいな みずの なかに しろい はなを さかせるよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "mai"
+    ],
+    "rarity": 1,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.city.maibara.lg.jp/kanko/guide/20888.html",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-mai-2",
+    "name": "いぶきやま",
+    "emoji": "🏞️",
+    "descriptionKana": "しがと ぎふの さかいに ある やまだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "mai"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.city.maibara.lg.jp/kanko/guide/20888.html",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-mai-3",
+    "name": "さめがいじゅく",
+    "emoji": "🏞️",
+    "descriptionKana": "まいばらの まちや その ちかくで しられている さめがいじゅくだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "mai"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://www.city.maibara.lg.jp/kanko/guide/20888.html",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ama-1",
+    "name": "あまがさきじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "あまがさきの まちや その ちかくで しられている あまがさきじょうだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "ama"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ama-2",
+    "name": "てらまち",
+    "emoji": "🏞️",
+    "descriptionKana": "あまがさきの まちや その ちかくで しられている てらまちだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "ama"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ama-3",
+    "name": "あまがさき うんが",
+    "emoji": "🏞️",
+    "descriptionKana": "あまがさきの まちや その ちかくで しられている あまがさき うんがだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "ama"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nishi-1",
+    "name": "にしのみや じんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "にしのみやの まちや その ちかくで しられている にしのみや じんじゃだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "nishi"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nishi-2",
+    "name": "みやみずの いど",
+    "emoji": "🏞️",
+    "descriptionKana": "にしのみやの まちや その ちかくで しられている みやみずの いどだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "nishi"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nishi-3",
+    "name": "さくら しゅくがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "にしのみやの まちや その ちかくで しられている さくら しゅくがわだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "nishi"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sanno-1",
+    "name": "いじんかん",
+    "emoji": "🏞️",
+    "descriptionKana": "さんのみやの まちや その ちかくで しられている いじんかんだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "sanno"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sanno-2",
+    "name": "いくたじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "さんのみやの まちや その ちかくで しられている いくたじんじゃだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "sanno"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sanno-3",
+    "name": "こうべビーフ",
+    "emoji": "🍴",
+    "descriptionKana": "さんのみやの まちや その ちかくで しられている こうべビーフだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "sanno"
+    ],
+    "rarity": 3,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kobe-1",
+    "name": "ハーバーランド",
+    "emoji": "🏞️",
+    "descriptionKana": "こうべの まちや その ちかくで しられている ハーバーランドだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "kobe"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kobe-2",
+    "name": "ポートタワー",
+    "emoji": "🏞️",
+    "descriptionKana": "こうべの まちや その ちかくで しられている ポートタワーだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "kobe"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kobe-3",
+    "name": "メリケンパーク",
+    "emoji": "🏞️",
+    "descriptionKana": "こうべの まちや その ちかくで しられている メリケンパークだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "kobe"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "28-0",
+    "name": "あかしだこ",
+    "emoji": "🐙",
+    "descriptionKana": "あかしの うみで とれる タコだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "akashi"
+    ],
+    "rarity": 1,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-akashi-2",
+    "name": "あかしやき",
+    "emoji": "🍴",
+    "descriptionKana": "あかしの まちや その ちかくで しられている あかしやきだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "akashi"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-akashi-3",
+    "name": "あかしじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "あかしの まちや その ちかくで しられている あかしじょうだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "akashi"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hime-1",
+    "name": "ひめじじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "しろい かべが しらさぎの ように みえるよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "hime"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hime-2",
+    "name": "こうこえん",
+    "emoji": "🏞️",
+    "descriptionKana": "ひめじの まちや その ちかくで しられている こうこえんだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "hime"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hime-3",
+    "name": "ひめじ どうぶつえん",
+    "emoji": "🏞️",
+    "descriptionKana": "ひめじの まちや その ちかくで しられている ひめじ どうぶつえんだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "hime"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-taka-1",
+    "name": "たからづか だいげきじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "たからづかの まちや その ちかくで しられている たからづか だいげきじょうだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "taka"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-taka-2",
+    "name": "てづか おさむ きねんかん",
+    "emoji": "🏞️",
+    "descriptionKana": "たからづかの まちや その ちかくで しられている てづか おさむ きねんかんだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "taka"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-taka-3",
+    "name": "はなのみち",
+    "emoji": "🏞️",
+    "descriptionKana": "たからづかの まちや その ちかくで しられている はなのみちだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "taka"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sanda-1",
+    "name": "さんだぎゅう",
+    "emoji": "🍴",
+    "descriptionKana": "さんだの まちや その ちかくで しられている さんだぎゅうだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "sanda"
+    ],
+    "rarity": 1,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sanda-2",
+    "name": "ひとはく",
+    "emoji": "🏞️",
+    "descriptionKana": "さんだの まちや その ちかくで しられている ひとはくだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "sanda"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sanda-3",
+    "name": "ありまふじ こうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "さんだの まちや その ちかくで しられている ありまふじ こうえんだよ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [
+      "sanda"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-fuku-1",
+    "name": "ふくちやまじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "ふくちやまの まちや その ちかくで しられている ふくちやまじょうだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "fuku"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-fuku-2",
+    "name": "ふくちやま どうぶつえん",
+    "emoji": "🏞️",
+    "descriptionKana": "ふくちやまの まちや その ちかくで しられている ふくちやま どうぶつえんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "fuku"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-fuku-3",
+    "name": "ゆらがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "ふくちやまの まちや その ちかくで しられている ゆらがわだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "fuku"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ayabe-1",
+    "name": "あやべ バラえん",
+    "emoji": "🌿",
+    "descriptionKana": "あやべの まちや その ちかくで しられている あやべ バラえんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "ayabe"
+    ],
+    "rarity": 1,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ayabe-2",
+    "name": "ぐんぜ はくぶつえん",
+    "emoji": "🏞️",
+    "descriptionKana": "あやべの まちや その ちかくで しられている ぐんぜ はくぶつえんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "ayabe"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ayabe-3",
+    "name": "あやべ とくさんかん",
+    "emoji": "🏞️",
+    "descriptionKana": "あやべの まちや その ちかくで しられている あやべ とくさんかんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "ayabe"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sonobe-1",
+    "name": "そのべじょう あと",
+    "emoji": "🏞️",
+    "descriptionKana": "そのべの まちや その ちかくで しられている そのべじょう あとだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "sonobe"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sonobe-2",
+    "name": "るりけい",
+    "emoji": "🏞️",
+    "descriptionKana": "そのべの まちや その ちかくで しられている るりけいだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "sonobe"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sonobe-3",
+    "name": "なんたんし ぶんかはくぶつかん",
+    "emoji": "🏞️",
+    "descriptionKana": "そのべの まちや その ちかくで しられている なんたんし ぶんかはくぶつかんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "sonobe"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kame-1",
+    "name": "ほづがわくだり",
+    "emoji": "🏞️",
+    "descriptionKana": "かめおかの まちや その ちかくで しられている ほづがわくだりだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kame"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kame-2",
+    "name": "かめおか うんどうこうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "かめおかの まちや その ちかくで しられている かめおか うんどうこうえんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kame"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kame-3",
+    "name": "あけち かめやまじょう あと",
+    "emoji": "🏞️",
+    "descriptionKana": "かめおかの まちや その ちかくで しられている あけち かめやまじょう あとだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kame"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-uji-1",
+    "name": "びょうどういん",
+    "emoji": "🏞️",
+    "descriptionKana": "うじの まちや その ちかくで しられている びょうどういんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "uji"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-uji-2",
+    "name": "うじちゃ",
+    "emoji": "🍴",
+    "descriptionKana": "うじの まちと ゆかりの ある おちゃだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "uji"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-uji-3",
+    "name": "うじがみじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "うじの まちや その ちかくで しられている うじがみじんじゃだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "uji"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-joyo-1",
+    "name": "あおだにの ウメ",
+    "emoji": "🌿",
+    "descriptionKana": "じょうようの まちや その ちかくで しられている あおだにの ウメだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "joyo"
+    ],
+    "rarity": 1,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-joyo-2",
+    "name": "こうのすやま うんどうこうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "じょうようの まちや その ちかくで しられている こうのすやま うんどうこうえんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "joyo"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-joyo-3",
+    "name": "じょうよう しりつ れきしみんぞくしりょうかん",
+    "emoji": "🏞️",
+    "descriptionKana": "じょうようの まちや その ちかくで しられている じょうよう しりつ れきしみんぞくしりょうかんだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "joyo"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kizu-1",
+    "name": "きづの まちなみ",
+    "emoji": "🏘️",
+    "descriptionKana": "きづがわの ちかくの まちだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kizu"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kizu-2",
+    "name": "きづがわの かわら",
+    "emoji": "🏞️",
+    "descriptionKana": "きづがわの かわべだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kizu"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kizu-3",
+    "name": "きづ えき",
+    "emoji": "🚉",
+    "descriptionKana": "いくつかの せんろが あつまる えきだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kizu"
+    ],
+    "rarity": 3,
+    "category": "てつどう",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "29-0",
+    "name": "ニホンジカ",
+    "emoji": "🦌",
+    "descriptionKana": "ならこうえんで みられる シカだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "nara"
+    ],
+    "rarity": 1,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "29-1",
+    "name": "ならの だいぶつ",
+    "emoji": "🏯",
+    "descriptionKana": "ならの まちや その ちかくで しられている ならの だいぶつだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "nara"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nara-3",
+    "name": "ならこうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "ならの まちや その ちかくで しられている ならこうえんだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "nara"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kori-1",
+    "name": "こおりやまの キンギョ",
+    "emoji": "🐟",
+    "descriptionKana": "こおりやまの まちや その ちかくで しられている こおりやまの キンギョだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "kori"
+    ],
+    "rarity": 1,
+    "category": "いきもの",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kori-2",
+    "name": "こおりやまじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "こおりやまの まちや その ちかくで しられている こおりやまじょうだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "kori"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kori-3",
+    "name": "はこもとかん こんや",
+    "emoji": "🏞️",
+    "descriptionKana": "こおりやまの まちや その ちかくで しられている はこもとかん こんやだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "kori"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-oji-1",
+    "name": "ゆきまる",
+    "emoji": "🏞️",
+    "descriptionKana": "おうじの まちや その ちかくで しられている ゆきまるだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "oji"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-oji-2",
+    "name": "だるまじ",
+    "emoji": "🏞️",
+    "descriptionKana": "おうじの まちや その ちかくで しられている だるまじだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "oji"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-oji-3",
+    "name": "やまとがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "おうじの まちや その ちかくで しられている やまとがわだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "oji"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyu-1",
+    "name": "きゅうほうじ りょくち",
+    "emoji": "🏞️",
+    "descriptionKana": "きゅうほうじの まちや その ちかくで しられている きゅうほうじ りょくちだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "kyu"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyu-2",
+    "name": "きゅうほうじ じないまち",
+    "emoji": "🏞️",
+    "descriptionKana": "きゅうほうじの まちや その ちかくで しられている きゅうほうじ じないまちだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "kyu"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyu-3",
+    "name": "けんしょうじ",
+    "emoji": "🏞️",
+    "descriptionKana": "きゅうほうじの まちや その ちかくで しられている けんしょうじだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "kyu"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ten-1",
+    "name": "てんのうじ どうぶつえん",
+    "emoji": "🏞️",
+    "descriptionKana": "てんのうじの まちや その ちかくで しられている てんのうじ どうぶつえんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "ten"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ten-2",
+    "name": "あべのハルカス",
+    "emoji": "🏞️",
+    "descriptionKana": "てんのうじの まちや その ちかくで しられている あべのハルカスだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "ten"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-ten-3",
+    "name": "してんのうじ",
+    "emoji": "🏞️",
+    "descriptionKana": "てんのうじの まちや その ちかくで しられている してんのうじだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "ten"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shinima-1",
+    "name": "つうてんかく",
+    "emoji": "🏞️",
+    "descriptionKana": "しんいまみやの まちや その ちかくで しられている つうてんかくだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shinima"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shinima-2",
+    "name": "くしかつ",
+    "emoji": "🍴",
+    "descriptionKana": "しんいまみやの まちや その ちかくで しられている くしかつだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shinima"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shinima-3",
+    "name": "しんせかい",
+    "emoji": "🏞️",
+    "descriptionKana": "しんいまみやの まちや その ちかくで しられている しんせかいだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shinima"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nishiku-1",
+    "name": "あじがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "にしくじょうの まちや その ちかくで しられている あじがわだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "nishiku"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nishiku-2",
+    "name": "にしくじょう こうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "にしくじょうの まちや その ちかくで しられている にしくじょう こうえんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "nishiku"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-nishiku-3",
+    "name": "このはな おおはし",
+    "emoji": "🌉",
+    "descriptionKana": "このはなくの うみの ちかくに ある はしだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "nishiku"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyob-1",
+    "name": "けま さくらのみやこうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "きょうばしの まちや その ちかくで しられている けま さくらのみやこうえんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "kyob"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kyob-2",
+    "name": "ふじた びじゅつかん",
+    "emoji": "🏞️",
+    "descriptionKana": "きょうばしの まちや その ちかくで しられている ふじた びじゅつかんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "kyob"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
   },
   {
     "id": "27-1",
-    "name": "大阪城",
+    "name": "おおさかじょう",
     "emoji": "🏯",
-    "descriptionKana": "おおさかに ある おしろ。",
+    "descriptionKana": "きょうばしの まちや その ちかくで しられている おおさかじょうだよ。",
     "prefectureCodes": [
       "27"
     ],
-    "stationIds": [],
+    "stationIds": [
+      "kyob"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hana-1",
+    "name": "あちはやおじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "阿遅速雄神社（あちはやおじんじゃ）",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "hana"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hana-2",
+    "name": "ねやがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "はなてんの まちや その ちかくで しられている ねやがわだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "hana"
+    ],
     "rarity": 2,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hana-3",
+    "name": "はなてん しょうてんがい",
+    "emoji": "🏞️",
+    "descriptionKana": "はなてんの まちや その ちかくで しられている はなてん しょうてんがいだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "hana"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shij-1",
+    "name": "いいもりやま",
+    "emoji": "🏞️",
+    "descriptionKana": "しじょうなわての まちや その ちかくで しられている いいもりやまだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shij"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shij-2",
+    "name": "しじょうなわてじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "しじょうなわての まちや その ちかくで しられている しじょうなわてじんじゃだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shij"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-shij-3",
+    "name": "くすのき まさつらの はか",
+    "emoji": "🏞️",
+    "descriptionKana": "しじょうなわての まちや その ちかくで しられている くすのき まさつらの はかだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "shij"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-matsu-1",
+    "name": "まついやまて えき",
+    "emoji": "🚉",
+    "descriptionKana": "がっけんとしせんの えきだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "matsu"
+    ],
+    "rarity": 1,
+    "category": "てつどう",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-matsu-2",
+    "name": "きょうたなべの ぎょくろ",
+    "emoji": "🍴",
+    "descriptionKana": "まついやまての まちや その ちかくで しられている きょうたなべの ぎょくろだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "matsu"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-matsu-3",
+    "name": "いっきゅうじ",
+    "emoji": "🏞️",
+    "descriptionKana": "まついやまての まちや その ちかくで しられている いっきゅうじだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "matsu"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sakai-1",
+    "name": "だいせん こふん",
+    "emoji": "🏞️",
+    "descriptionKana": "さかいしの まちや その ちかくで しられている だいせん こふんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "sakai"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sakai-2",
+    "name": "さかいし はくぶつかん",
+    "emoji": "🏞️",
+    "descriptionKana": "さかいしの まちや その ちかくで しられている さかいし はくぶつかんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "sakai"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-sakai-3",
+    "name": "さかいの はもの",
+    "emoji": "🏞️",
+    "descriptionKana": "さかいしの まちや その ちかくで しられている さかいの はものだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "sakai"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hino-1",
+    "name": "ひねじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "ひねのの まちや その ちかくで しられている ひねじんじゃだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "hino"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://visitizumisanojpn.com/hine-shrine/",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hino-2",
+    "name": "じげんいん",
+    "emoji": "🏞️",
+    "descriptionKana": "こくほうの たほうとうが あるよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "hino"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://visitizumisanojpn.com/jigen-in-temple/",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hino-3",
+    "name": "おおいせき こうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "ひねのの まちや その ちかくで しられている おおいせき こうえんだよ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [
+      "hino"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-verified",
+    "sourceUrl": "https://visitizumisanojpn.com/hine-shrine/",
+    "verification": "資料確認済",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-waka-1",
+    "name": "わかやまじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "わかやまの まちや その ちかくで しられている わかやまじょうだよ。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [
+      "waka"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-waka-2",
+    "name": "わかやま ラーメン",
+    "emoji": "🍴",
+    "descriptionKana": "わかやまの まちや その ちかくで しられている わかやま ラーメンだよ。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [
+      "waka"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-waka-3",
+    "name": "わかやまじょう どうぶつえん",
+    "emoji": "🏞️",
+    "descriptionKana": "わかやまの まちや その ちかくで しられている わかやまじょう どうぶつえんだよ。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [
+      "waka"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hashi-1",
+    "name": "はしもとの カキ",
+    "emoji": "🍴",
+    "descriptionKana": "はしもとの まちや その ちかくで しられている はしもとの カキだよ。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [
+      "hashi"
+    ],
+    "rarity": 1,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hashi-2",
+    "name": "すぎむら こうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "はしもとの まちや その ちかくで しられている すぎむら こうえんだよ。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [
+      "hashi"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-hashi-3",
+    "name": "きのかわ",
+    "emoji": "🏞️",
+    "descriptionKana": "はしもとの まちや その ちかくで しられている きのかわだよ。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [
+      "hashi"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-gojo-1",
+    "name": "ごじょう しんまち",
+    "emoji": "🏞️",
+    "descriptionKana": "ごじょうの まちや その ちかくで しられている ごじょう しんまちだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "gojo"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-gojo-2",
+    "name": "かきのはずし",
+    "emoji": "🍴",
+    "descriptionKana": "カキの はで つつんだ おすしだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "gojo"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-gojo-3",
+    "name": "よしのがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "ごじょうの まちや その ちかくで しられている よしのがわだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "gojo"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-takada-1",
+    "name": "おおなか こうえん",
+    "emoji": "🏞️",
+    "descriptionKana": "たかだの まちや その ちかくで しられている おおなか こうえんだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "takada"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-takada-2",
+    "name": "せんりゅうじ",
+    "emoji": "🏞️",
+    "descriptionKana": "専立寺（せんりゅうじ）",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "takada"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-takada-3",
+    "name": "たかだがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "たかだの まちや その ちかくで しられている たかだがわだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "takada"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-saku-1",
+    "name": "おおみわじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "さくらいの まちや その ちかくで しられている おおみわじんじゃだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "saku"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-saku-2",
+    "name": "みわそうめん",
+    "emoji": "🍴",
+    "descriptionKana": "さくらいの まちや その ちかくで しられている みわそうめんだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "saku"
+    ],
+    "rarity": 2,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-saku-3",
+    "name": "はせでら",
+    "emoji": "🏞️",
+    "descriptionKana": "さくらいの まちや その ちかくで しられている はせでらだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "saku"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tenri-1",
+    "name": "いそのかみじんぐう",
+    "emoji": "🏞️",
+    "descriptionKana": "てんりの まちや その ちかくで しられている いそのかみじんぐうだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "tenri"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tenri-2",
+    "name": "やまのべの みち",
+    "emoji": "🏞️",
+    "descriptionKana": "てんりの まちや その ちかくで しられている やまのべの みちだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "tenri"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tenri-3",
+    "name": "くろづか こふん",
+    "emoji": "🏞️",
+    "descriptionKana": "てんりの まちや その ちかくで しられている くろづか こふんだよ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [
+      "tenri"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kamo-1",
+    "name": "じょうるりじ",
+    "emoji": "🏞️",
+    "descriptionKana": "じょうるりじは この ちいきの スポットだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kamo"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kamo-2",
+    "name": "きづがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "かもの まちや その ちかくで しられている きづがわだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kamo"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kamo-3",
+    "name": "がんせんじ",
+    "emoji": "🏞️",
+    "descriptionKana": "がんせんじは この ちいきの スポットだよ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [
+      "kamo"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "24-1",
+    "name": "いがの にんじゃ",
+    "emoji": "🥷",
+    "descriptionKana": "いがうえのの まちや その ちかくで しられている いがの にんじゃだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "iga"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-iga-2",
+    "name": "いがうえのじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "いがうえのの まちや その ちかくで しられている いがうえのじょうだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "iga"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-iga-3",
+    "name": "いがぎゅう",
+    "emoji": "🍴",
+    "descriptionKana": "いがうえのの まちや その ちかくで しられている いがぎゅうだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "iga"
+    ],
+    "rarity": 3,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tsuge-1",
+    "name": "つげじゅく",
+    "emoji": "🏞️",
+    "descriptionKana": "つげの まちや その ちかくで しられている つげじゅくだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "tsuge"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tsuge-2",
+    "name": "れいざん",
+    "emoji": "🏞️",
+    "descriptionKana": "つげの まちや その ちかくで しられている れいざんだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "tsuge"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-tsuge-3",
+    "name": "つげ えき",
+    "emoji": "🚉",
+    "descriptionKana": "くさつせんと かんさいほんせんが つながる えきだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "tsuge"
+    ],
+    "rarity": 3,
+    "category": "てつどう",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kamey-1",
+    "name": "かめやまじょう あと",
+    "emoji": "🏞️",
+    "descriptionKana": "かめやまの まちや その ちかくで しられている かめやまじょう あとだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "kamey"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kamey-2",
+    "name": "せきじゅく",
+    "emoji": "🏞️",
+    "descriptionKana": "かめやまの まちや その ちかくで しられている せきじゅくだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "kamey"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kamey-3",
+    "name": "かめやま みそやきうどん",
+    "emoji": "🍴",
+    "descriptionKana": "かめやまの まちや その ちかくで しられている かめやま みそやきうどんだよ。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [
+      "kamey"
+    ],
+    "rarity": 3,
+    "category": "グルメ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-koka-1",
+    "name": "こうかのさと にんじゅつむら",
+    "emoji": "🏞️",
+    "descriptionKana": "こうかの まちや その ちかくで しられている こうかのさと にんじゅつむらだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "koka"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-koka-2",
+    "name": "こうかの くすり",
+    "emoji": "🏞️",
+    "descriptionKana": "こうかの まちや その ちかくで しられている こうかの くすりだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "koka"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-koka-3",
+    "name": "あぶらひじんじゃ",
+    "emoji": "🏞️",
+    "descriptionKana": "こうかの まちや その ちかくで しられている あぶらひじんじゃだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "koka"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kibuk-1",
+    "name": "みなくちじょう",
+    "emoji": "🏞️",
+    "descriptionKana": "きぶかわの まちや その ちかくで しられている みなくちじょうだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "kibuk"
+    ],
+    "rarity": 1,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kibuk-2",
+    "name": "みなくち ひきやままつり",
+    "emoji": "🏞️",
+    "descriptionKana": "きぶかわの まちや その ちかくで しられている みなくち ひきやままつりだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "kibuk"
+    ],
+    "rarity": 2,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
+  },
+  {
+    "id": "local-kibuk-3",
+    "name": "やすがわ",
+    "emoji": "🏞️",
+    "descriptionKana": "きぶかわの まちや その ちかくで しられている やすがわだよ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [
+      "kibuk"
+    ],
+    "rarity": 3,
+    "category": "めいしょ",
+    "associationType": "駅周辺・市域",
+    "sourceId": "local-pending",
+    "sourceUrl": "",
+    "verification": "個別出典未照合",
+    "imagePath": "",
+    "imageCredit": "絵文字（写真未収録）"
   },
   {
     "id": "27-p",
@@ -37,21 +3009,8 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
-  },
-  {
-    "id": "26-0",
-    "name": "やつはし",
-    "emoji": "🍘",
-    "descriptionKana": "きょうとの おかし。",
-    "prefectureCodes": [
-      "26"
-    ],
-    "stationIds": [],
-    "rarity": 1,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "category": "とどうふけん",
+    "legacyOnly": false
   },
   {
     "id": "26-1",
@@ -65,7 +3024,8 @@
     "rarity": 2,
     "category": "ご当地",
     "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "sourceId": "regional-pending",
+    "legacyOnly": true
   },
   {
     "id": "26-p",
@@ -77,21 +3037,8 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
-  },
-  {
-    "id": "28-0",
-    "name": "あかしだこ",
-    "emoji": "🐙",
-    "descriptionKana": "あかしの うみで とれる タコ。",
-    "prefectureCodes": [
-      "28"
-    ],
-    "stationIds": [],
-    "rarity": 1,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "category": "とどうふけん",
+    "legacyOnly": false
   },
   {
     "id": "28-1",
@@ -105,7 +3052,8 @@
     "rarity": 2,
     "category": "ご当地",
     "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "sourceId": "regional-pending",
+    "legacyOnly": true
   },
   {
     "id": "28-p",
@@ -117,7 +3065,8 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
+    "category": "とどうふけん",
+    "legacyOnly": false
   },
   {
     "id": "25-0",
@@ -131,21 +3080,8 @@
     "rarity": 1,
     "category": "ご当地",
     "associationType": "府県との関連",
-    "sourceId": "regional-pending"
-  },
-  {
-    "id": "25-1",
-    "name": "びわこ",
-    "emoji": "🌊",
-    "descriptionKana": "にほんで いちばん おおきな みずうみ。",
-    "prefectureCodes": [
-      "25"
-    ],
-    "stationIds": [],
-    "rarity": 2,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "sourceId": "regional-pending",
+    "legacyOnly": true
   },
   {
     "id": "25-p",
@@ -157,35 +3093,8 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
-  },
-  {
-    "id": "29-0",
-    "name": "ニホンジカ",
-    "emoji": "🦌",
-    "descriptionKana": "ならこうえんで みられる シカ。",
-    "prefectureCodes": [
-      "29"
-    ],
-    "stationIds": [],
-    "rarity": 1,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
-  },
-  {
-    "id": "29-1",
-    "name": "だいぶつ",
-    "emoji": "🏯",
-    "descriptionKana": "とうだいじの おおきな ほとけさま。",
-    "prefectureCodes": [
-      "29"
-    ],
-    "stationIds": [],
-    "rarity": 2,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "category": "とどうふけん",
+    "legacyOnly": false
   },
   {
     "id": "29-p",
@@ -197,7 +3106,8 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
+    "category": "とどうふけん",
+    "legacyOnly": false
   },
   {
     "id": "30-0",
@@ -211,7 +3121,8 @@
     "rarity": 1,
     "category": "ご当地",
     "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "sourceId": "regional-pending",
+    "legacyOnly": true
   },
   {
     "id": "30-1",
@@ -225,7 +3136,8 @@
     "rarity": 2,
     "category": "ご当地",
     "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "sourceId": "regional-pending",
+    "legacyOnly": true
   },
   {
     "id": "30-p",
@@ -237,7 +3149,8 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
+    "category": "とどうふけん",
+    "legacyOnly": false
   },
   {
     "id": "24-0",
@@ -251,21 +3164,8 @@
     "rarity": 1,
     "category": "ご当地",
     "associationType": "府県との関連",
-    "sourceId": "regional-pending"
-  },
-  {
-    "id": "24-1",
-    "name": "いがの にんじゃ",
-    "emoji": "🥷",
-    "descriptionKana": "いがは にんじゃで しられる。",
-    "prefectureCodes": [
-      "24"
-    ],
-    "stationIds": [],
-    "rarity": 2,
-    "category": "ご当地",
-    "associationType": "府県との関連",
-    "sourceId": "regional-pending"
+    "sourceId": "regional-pending",
+    "legacyOnly": true
   },
   {
     "id": "24-p",
@@ -277,6 +3177,7 @@
     ],
     "stationIds": [],
     "rarity": 1,
-    "category": "とどうふけん"
+    "category": "とどうふけん",
+    "legacyOnly": false
   }
 ]
