@@ -1,0 +1,189 @@
+[
+  {
+    "id": "0",
+    "name": "JR京都線・琵琶湖線",
+    "kana": "きょうとせん・びわこせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "osaka",
+      "shin",
+      "ib",
+      "tak",
+      "kyoto",
+      "yama",
+      "ot",
+      "kusa",
+      "hiko",
+      "mai"
+    ]
+  },
+  {
+    "id": "1",
+    "name": "JR神戸線",
+    "kana": "こうべせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "osaka",
+      "ama",
+      "nishi",
+      "sanno",
+      "kobe",
+      "akashi",
+      "hime"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "JR宝塚線・福知山線",
+    "kana": "たからづかせん・ふくちやません",
+    "operator": "JR",
+    "orderedStationIds": [
+      "ama",
+      "taka",
+      "sanda",
+      "fuku"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "山陰本線",
+    "kana": "さんいんほんせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "kyoto",
+      "kame",
+      "sonobe",
+      "ayabe",
+      "fuku"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "奈良線",
+    "kana": "ならせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "kyoto",
+      "uji",
+      "joyo",
+      "kizu",
+      "nara"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "大和路線",
+    "kana": "やまとじせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "kamo",
+      "kizu",
+      "nara",
+      "kori",
+      "oji",
+      "kyu",
+      "ten",
+      "shinima"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "大阪環状線",
+    "kana": "おおさかかんじょうせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "osaka",
+      "kyob",
+      "ten",
+      "shinima",
+      "nishiku",
+      "osaka"
+    ]
+  },
+  {
+    "id": "7",
+    "name": "おおさか東線",
+    "kana": "おおさかひがしせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "osaka",
+      "shin",
+      "hana",
+      "kyu"
+    ]
+  },
+  {
+    "id": "8",
+    "name": "学研都市線",
+    "kana": "がっけんとしせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "kyob",
+      "hana",
+      "shij",
+      "matsu",
+      "kizu"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "阪和線",
+    "kana": "はんわせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "ten",
+      "sakai",
+      "hino",
+      "waka"
+    ]
+  },
+  {
+    "id": "10",
+    "name": "和歌山線",
+    "kana": "わかやません",
+    "operator": "JR",
+    "orderedStationIds": [
+      "waka",
+      "hashi",
+      "gojo",
+      "takada",
+      "oji"
+    ]
+  },
+  {
+    "id": "11",
+    "name": "万葉まほろば線",
+    "kana": "まんようまほろばせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "nara",
+      "tenri",
+      "saku",
+      "takada"
+    ]
+  },
+  {
+    "id": "12",
+    "name": "関西本線",
+    "kana": "かんさいほんせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "kamo",
+      "iga",
+      "tsuge",
+      "kamey"
+    ]
+  },
+  {
+    "id": "13",
+    "name": "草津線",
+    "kana": "くさつせん",
+    "operator": "JR",
+    "orderedStationIds": [
+      "kusa",
+      "kibuk",
+      "koka",
+      "tsuge"
+    ]
+  }
+]

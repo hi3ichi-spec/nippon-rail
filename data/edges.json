@@ -1,0 +1,368 @@
+[
+  {
+    "to": "shin",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "osaka"
+  },
+  {
+    "to": "ib",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "shin"
+  },
+  {
+    "to": "tak",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "ib"
+  },
+  {
+    "to": "kyoto",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "tak"
+  },
+  {
+    "to": "yama",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "kyoto"
+  },
+  {
+    "to": "ot",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "yama"
+  },
+  {
+    "to": "kusa",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "ot"
+  },
+  {
+    "to": "hiko",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "kusa"
+  },
+  {
+    "to": "mai",
+    "lineId": "0",
+    "mode": "rail",
+    "from": "hiko"
+  },
+  {
+    "to": "ama",
+    "lineId": "1",
+    "mode": "rail",
+    "from": "osaka"
+  },
+  {
+    "to": "nishi",
+    "lineId": "1",
+    "mode": "rail",
+    "from": "ama"
+  },
+  {
+    "to": "sanno",
+    "lineId": "1",
+    "mode": "rail",
+    "from": "nishi"
+  },
+  {
+    "to": "kobe",
+    "lineId": "1",
+    "mode": "rail",
+    "from": "sanno"
+  },
+  {
+    "to": "akashi",
+    "lineId": "1",
+    "mode": "rail",
+    "from": "kobe"
+  },
+  {
+    "to": "hime",
+    "lineId": "1",
+    "mode": "rail",
+    "from": "akashi"
+  },
+  {
+    "to": "taka",
+    "lineId": "2",
+    "mode": "rail",
+    "from": "ama"
+  },
+  {
+    "to": "sanda",
+    "lineId": "2",
+    "mode": "rail",
+    "from": "taka"
+  },
+  {
+    "to": "fuku",
+    "lineId": "2",
+    "mode": "rail",
+    "from": "sanda"
+  },
+  {
+    "to": "kame",
+    "lineId": "3",
+    "mode": "rail",
+    "from": "kyoto"
+  },
+  {
+    "to": "sonobe",
+    "lineId": "3",
+    "mode": "rail",
+    "from": "kame"
+  },
+  {
+    "to": "ayabe",
+    "lineId": "3",
+    "mode": "rail",
+    "from": "sonobe"
+  },
+  {
+    "to": "fuku",
+    "lineId": "3",
+    "mode": "rail",
+    "from": "ayabe"
+  },
+  {
+    "to": "uji",
+    "lineId": "4",
+    "mode": "rail",
+    "from": "kyoto"
+  },
+  {
+    "to": "joyo",
+    "lineId": "4",
+    "mode": "rail",
+    "from": "uji"
+  },
+  {
+    "to": "kizu",
+    "lineId": "4",
+    "mode": "rail",
+    "from": "joyo"
+  },
+  {
+    "to": "nara",
+    "lineId": "4",
+    "mode": "rail",
+    "from": "kizu"
+  },
+  {
+    "to": "kizu",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "kamo"
+  },
+  {
+    "to": "nara",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "kizu"
+  },
+  {
+    "to": "kori",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "nara"
+  },
+  {
+    "to": "oji",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "kori"
+  },
+  {
+    "to": "kyu",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "oji"
+  },
+  {
+    "to": "ten",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "kyu"
+  },
+  {
+    "to": "shinima",
+    "lineId": "5",
+    "mode": "rail",
+    "from": "ten"
+  },
+  {
+    "to": "kyob",
+    "lineId": "6",
+    "mode": "rail",
+    "from": "osaka"
+  },
+  {
+    "to": "ten",
+    "lineId": "6",
+    "mode": "rail",
+    "from": "kyob"
+  },
+  {
+    "to": "shinima",
+    "lineId": "6",
+    "mode": "rail",
+    "from": "ten"
+  },
+  {
+    "to": "nishiku",
+    "lineId": "6",
+    "mode": "rail",
+    "from": "shinima"
+  },
+  {
+    "to": "osaka",
+    "lineId": "6",
+    "mode": "rail",
+    "from": "nishiku"
+  },
+  {
+    "to": "shin",
+    "lineId": "7",
+    "mode": "rail",
+    "from": "osaka"
+  },
+  {
+    "to": "hana",
+    "lineId": "7",
+    "mode": "rail",
+    "from": "shin"
+  },
+  {
+    "to": "kyu",
+    "lineId": "7",
+    "mode": "rail",
+    "from": "hana"
+  },
+  {
+    "to": "hana",
+    "lineId": "8",
+    "mode": "rail",
+    "from": "kyob"
+  },
+  {
+    "to": "shij",
+    "lineId": "8",
+    "mode": "rail",
+    "from": "hana"
+  },
+  {
+    "to": "matsu",
+    "lineId": "8",
+    "mode": "rail",
+    "from": "shij"
+  },
+  {
+    "to": "kizu",
+    "lineId": "8",
+    "mode": "rail",
+    "from": "matsu"
+  },
+  {
+    "to": "sakai",
+    "lineId": "9",
+    "mode": "rail",
+    "from": "ten"
+  },
+  {
+    "to": "hino",
+    "lineId": "9",
+    "mode": "rail",
+    "from": "sakai"
+  },
+  {
+    "to": "waka",
+    "lineId": "9",
+    "mode": "rail",
+    "from": "hino"
+  },
+  {
+    "to": "hashi",
+    "lineId": "10",
+    "mode": "rail",
+    "from": "waka"
+  },
+  {
+    "to": "gojo",
+    "lineId": "10",
+    "mode": "rail",
+    "from": "hashi"
+  },
+  {
+    "to": "takada",
+    "lineId": "10",
+    "mode": "rail",
+    "from": "gojo"
+  },
+  {
+    "to": "oji",
+    "lineId": "10",
+    "mode": "rail",
+    "from": "takada"
+  },
+  {
+    "to": "tenri",
+    "lineId": "11",
+    "mode": "rail",
+    "from": "nara"
+  },
+  {
+    "to": "saku",
+    "lineId": "11",
+    "mode": "rail",
+    "from": "tenri"
+  },
+  {
+    "to": "takada",
+    "lineId": "11",
+    "mode": "rail",
+    "from": "saku"
+  },
+  {
+    "to": "iga",
+    "lineId": "12",
+    "mode": "rail",
+    "from": "kamo"
+  },
+  {
+    "to": "tsuge",
+    "lineId": "12",
+    "mode": "rail",
+    "from": "iga"
+  },
+  {
+    "to": "kamey",
+    "lineId": "12",
+    "mode": "rail",
+    "from": "tsuge"
+  },
+  {
+    "to": "kibuk",
+    "lineId": "13",
+    "mode": "rail",
+    "from": "kusa"
+  },
+  {
+    "to": "koka",
+    "lineId": "13",
+    "mode": "rail",
+    "from": "kibuk"
+  },
+  {
+    "to": "tsuge",
+    "lineId": "13",
+    "mode": "rail",
+    "from": "koka"
+  }
+]

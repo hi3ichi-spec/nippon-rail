@@ -1,0 +1,452 @@
+[
+  {
+    "id": "osaka",
+    "name": "大阪",
+    "kana": "おおさか",
+    "prefectureCode": "27",
+    "lat": 34.702,
+    "lon": 135.496,
+    "destinationEligible": true
+  },
+  {
+    "id": "shin",
+    "name": "新大阪",
+    "kana": "しんおおさか",
+    "prefectureCode": "27",
+    "lat": 34.733,
+    "lon": 135.5,
+    "destinationEligible": true
+  },
+  {
+    "id": "ib",
+    "name": "茨木",
+    "kana": "いばらき",
+    "prefectureCode": "27",
+    "lat": 34.815,
+    "lon": 135.562,
+    "destinationEligible": true
+  },
+  {
+    "id": "tak",
+    "name": "高槻",
+    "kana": "たかつき",
+    "prefectureCode": "27",
+    "lat": 34.852,
+    "lon": 135.617,
+    "destinationEligible": true
+  },
+  {
+    "id": "kyoto",
+    "name": "京都",
+    "kana": "きょうと",
+    "prefectureCode": "26",
+    "lat": 34.985,
+    "lon": 135.758,
+    "destinationEligible": true
+  },
+  {
+    "id": "yama",
+    "name": "山科",
+    "kana": "やましな",
+    "prefectureCode": "26",
+    "lat": 34.992,
+    "lon": 135.817,
+    "destinationEligible": true
+  },
+  {
+    "id": "ot",
+    "name": "大津",
+    "kana": "おおつ",
+    "prefectureCode": "25",
+    "lat": 35.003,
+    "lon": 135.864,
+    "destinationEligible": true
+  },
+  {
+    "id": "kusa",
+    "name": "草津",
+    "kana": "くさつ",
+    "prefectureCode": "25",
+    "lat": 35.022,
+    "lon": 135.962,
+    "destinationEligible": true
+  },
+  {
+    "id": "hiko",
+    "name": "彦根",
+    "kana": "ひこね",
+    "prefectureCode": "25",
+    "lat": 35.272,
+    "lon": 136.263,
+    "destinationEligible": true
+  },
+  {
+    "id": "mai",
+    "name": "米原",
+    "kana": "まいばら",
+    "prefectureCode": "25",
+    "lat": 35.314,
+    "lon": 136.29,
+    "destinationEligible": true
+  },
+  {
+    "id": "ama",
+    "name": "尼崎",
+    "kana": "あまがさき",
+    "prefectureCode": "28",
+    "lat": 34.732,
+    "lon": 135.431,
+    "destinationEligible": true
+  },
+  {
+    "id": "nishi",
+    "name": "西宮",
+    "kana": "にしのみや",
+    "prefectureCode": "28",
+    "lat": 34.739,
+    "lon": 135.348,
+    "destinationEligible": true
+  },
+  {
+    "id": "sanno",
+    "name": "三ノ宮",
+    "kana": "さんのみや",
+    "prefectureCode": "28",
+    "lat": 34.694,
+    "lon": 135.195,
+    "destinationEligible": true
+  },
+  {
+    "id": "kobe",
+    "name": "神戸",
+    "kana": "こうべ",
+    "prefectureCode": "28",
+    "lat": 34.679,
+    "lon": 135.178,
+    "destinationEligible": true
+  },
+  {
+    "id": "akashi",
+    "name": "明石",
+    "kana": "あかし",
+    "prefectureCode": "28",
+    "lat": 34.649,
+    "lon": 134.993,
+    "destinationEligible": true
+  },
+  {
+    "id": "hime",
+    "name": "姫路",
+    "kana": "ひめじ",
+    "prefectureCode": "28",
+    "lat": 34.828,
+    "lon": 134.691,
+    "destinationEligible": true
+  },
+  {
+    "id": "taka",
+    "name": "宝塚",
+    "kana": "たからづか",
+    "prefectureCode": "28",
+    "lat": 34.811,
+    "lon": 135.341,
+    "destinationEligible": true
+  },
+  {
+    "id": "sanda",
+    "name": "三田",
+    "kana": "さんだ",
+    "prefectureCode": "28",
+    "lat": 34.889,
+    "lon": 135.23,
+    "destinationEligible": true
+  },
+  {
+    "id": "fuku",
+    "name": "福知山",
+    "kana": "ふくちやま",
+    "prefectureCode": "26",
+    "lat": 35.297,
+    "lon": 135.119,
+    "destinationEligible": true
+  },
+  {
+    "id": "ayabe",
+    "name": "綾部",
+    "kana": "あやべ",
+    "prefectureCode": "26",
+    "lat": 35.302,
+    "lon": 135.251,
+    "destinationEligible": true
+  },
+  {
+    "id": "sonobe",
+    "name": "園部",
+    "kana": "そのべ",
+    "prefectureCode": "26",
+    "lat": 35.102,
+    "lon": 135.484,
+    "destinationEligible": true
+  },
+  {
+    "id": "kame",
+    "name": "亀岡",
+    "kana": "かめおか",
+    "prefectureCode": "26",
+    "lat": 35.016,
+    "lon": 135.583,
+    "destinationEligible": true
+  },
+  {
+    "id": "uji",
+    "name": "宇治",
+    "kana": "うじ",
+    "prefectureCode": "26",
+    "lat": 34.89,
+    "lon": 135.8,
+    "destinationEligible": true
+  },
+  {
+    "id": "joyo",
+    "name": "城陽",
+    "kana": "じょうよう",
+    "prefectureCode": "26",
+    "lat": 34.856,
+    "lon": 135.779,
+    "destinationEligible": true
+  },
+  {
+    "id": "kizu",
+    "name": "木津",
+    "kana": "きづ",
+    "prefectureCode": "26",
+    "lat": 34.736,
+    "lon": 135.824,
+    "destinationEligible": true
+  },
+  {
+    "id": "nara",
+    "name": "奈良",
+    "kana": "なら",
+    "prefectureCode": "29",
+    "lat": 34.68,
+    "lon": 135.818,
+    "destinationEligible": true
+  },
+  {
+    "id": "kori",
+    "name": "郡山",
+    "kana": "こおりやま",
+    "prefectureCode": "29",
+    "lat": 34.648,
+    "lon": 135.792,
+    "destinationEligible": true
+  },
+  {
+    "id": "oji",
+    "name": "王寺",
+    "kana": "おうじ",
+    "prefectureCode": "29",
+    "lat": 34.597,
+    "lon": 135.704,
+    "destinationEligible": true
+  },
+  {
+    "id": "kyu",
+    "name": "久宝寺",
+    "kana": "きゅうほうじ",
+    "prefectureCode": "27",
+    "lat": 34.622,
+    "lon": 135.584,
+    "destinationEligible": true
+  },
+  {
+    "id": "ten",
+    "name": "天王寺",
+    "kana": "てんのうじ",
+    "prefectureCode": "27",
+    "lat": 34.647,
+    "lon": 135.514,
+    "destinationEligible": true
+  },
+  {
+    "id": "shinima",
+    "name": "新今宮",
+    "kana": "しんいまみや",
+    "prefectureCode": "27",
+    "lat": 34.65,
+    "lon": 135.501,
+    "destinationEligible": true
+  },
+  {
+    "id": "nishiku",
+    "name": "西九条",
+    "kana": "にしくじょう",
+    "prefectureCode": "27",
+    "lat": 34.683,
+    "lon": 135.466,
+    "destinationEligible": true
+  },
+  {
+    "id": "kyob",
+    "name": "京橋",
+    "kana": "きょうばし",
+    "prefectureCode": "27",
+    "lat": 34.696,
+    "lon": 135.534,
+    "destinationEligible": true
+  },
+  {
+    "id": "hana",
+    "name": "放出",
+    "kana": "はなてん",
+    "prefectureCode": "27",
+    "lat": 34.688,
+    "lon": 135.562,
+    "destinationEligible": true
+  },
+  {
+    "id": "shij",
+    "name": "四条畷",
+    "kana": "しじょうなわて",
+    "prefectureCode": "27",
+    "lat": 34.731,
+    "lon": 135.639,
+    "destinationEligible": true
+  },
+  {
+    "id": "matsu",
+    "name": "松井山手",
+    "kana": "まついやまて",
+    "prefectureCode": "26",
+    "lat": 34.833,
+    "lon": 135.728,
+    "destinationEligible": true
+  },
+  {
+    "id": "sakai",
+    "name": "堺市",
+    "kana": "さかいし",
+    "prefectureCode": "27",
+    "lat": 34.577,
+    "lon": 135.499,
+    "destinationEligible": true
+  },
+  {
+    "id": "hino",
+    "name": "日根野",
+    "kana": "ひねの",
+    "prefectureCode": "27",
+    "lat": 34.39,
+    "lon": 135.331,
+    "destinationEligible": true
+  },
+  {
+    "id": "waka",
+    "name": "和歌山",
+    "kana": "わかやま",
+    "prefectureCode": "30",
+    "lat": 34.232,
+    "lon": 135.191,
+    "destinationEligible": true
+  },
+  {
+    "id": "hashi",
+    "name": "橋本",
+    "kana": "はしもと",
+    "prefectureCode": "30",
+    "lat": 34.319,
+    "lon": 135.615,
+    "destinationEligible": true
+  },
+  {
+    "id": "gojo",
+    "name": "五条",
+    "kana": "ごじょう",
+    "prefectureCode": "29",
+    "lat": 34.356,
+    "lon": 135.7,
+    "destinationEligible": true
+  },
+  {
+    "id": "takada",
+    "name": "高田",
+    "kana": "たかだ",
+    "prefectureCode": "29",
+    "lat": 34.516,
+    "lon": 135.745,
+    "destinationEligible": true
+  },
+  {
+    "id": "saku",
+    "name": "桜井",
+    "kana": "さくらい",
+    "prefectureCode": "29",
+    "lat": 34.513,
+    "lon": 135.846,
+    "destinationEligible": true
+  },
+  {
+    "id": "tenri",
+    "name": "天理",
+    "kana": "てんり",
+    "prefectureCode": "29",
+    "lat": 34.601,
+    "lon": 135.831,
+    "destinationEligible": true
+  },
+  {
+    "id": "kamo",
+    "name": "加茂",
+    "kana": "かも",
+    "prefectureCode": "26",
+    "lat": 34.752,
+    "lon": 135.87,
+    "destinationEligible": true
+  },
+  {
+    "id": "iga",
+    "name": "伊賀上野",
+    "kana": "いがうえの",
+    "prefectureCode": "24",
+    "lat": 34.79,
+    "lon": 136.123,
+    "destinationEligible": true
+  },
+  {
+    "id": "tsuge",
+    "name": "柘植",
+    "kana": "つげ",
+    "prefectureCode": "24",
+    "lat": 34.848,
+    "lon": 136.156,
+    "destinationEligible": true
+  },
+  {
+    "id": "kamey",
+    "name": "亀山",
+    "kana": "かめやま",
+    "prefectureCode": "24",
+    "lat": 34.851,
+    "lon": 136.451,
+    "destinationEligible": true
+  },
+  {
+    "id": "koka",
+    "name": "甲賀",
+    "kana": "こうか",
+    "prefectureCode": "25",
+    "lat": 34.9,
+    "lon": 136.218,
+    "destinationEligible": true
+  },
+  {
+    "id": "kibuk",
+    "name": "貴生川",
+    "kana": "きぶかわ",
+    "prefectureCode": "25",
+    "lat": 34.933,
+    "lon": 136.154,
+    "destinationEligible": true
+  }
+]

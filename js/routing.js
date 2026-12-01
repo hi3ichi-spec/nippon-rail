@@ -1,0 +1,3 @@
+export function network(stations,edges){const adj=Object.fromEntries(stations.map(s=>[s.id,[]]));for(const e of edges){adj[e.from].push({to:e.to,lineId:e.lineId});adj[e.to].push({to:e.from,lineId:e.lineId})}return adj}
+export function distances(adj,target,blocked=[]){const ban=new Set(blocked),d={[target]:0},q=[target];for(let i=0;i<q.length;i++)for(const e of adj[q[i]])if(!ban.has(e.to)&&d[e.to]===undefined){d[e.to]=d[q[i]]+1;q.push(e.to)}return d}
+export function options(adj,at,target,visited){const d=distances(adj,target,visited.filter(x=>x!==target&&x!==at));const next=distances(adj,target,[...visited,at].filter(x=>x!==target));return adj[at].filter(e=>!visited.includes(e.to)&&next[e.to]!==undefined&&next[e.to]+1<=d[at]+2&&next[e.to]<=d[at]);}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "27-0",
+    "name": "たこやき",
+    "emoji": "🐙",
+    "descriptionKana": "おおさかの にんきの たべもの。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "27-1",
+    "name": "大阪城",
+    "emoji": "🏯",
+    "descriptionKana": "おおさかに ある おしろ。",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "27-p",
+    "name": "おおさか カード",
+    "emoji": "🗾",
+    "descriptionKana": "おおさかに きたよ！",
+    "prefectureCodes": [
+      "27"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  },
+  {
+    "id": "26-0",
+    "name": "やつはし",
+    "emoji": "🍘",
+    "descriptionKana": "きょうとの おかし。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "26-1",
+    "name": "オオサンショウウオ",
+    "emoji": "🦎",
+    "descriptionKana": "きょうとの かわにも すむ。",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "26-p",
+    "name": "きょうと カード",
+    "emoji": "🗾",
+    "descriptionKana": "きょうとに きたよ！",
+    "prefectureCodes": [
+      "26"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  },
+  {
+    "id": "28-0",
+    "name": "あかしだこ",
+    "emoji": "🐙",
+    "descriptionKana": "あかしの うみで とれる タコ。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "28-1",
+    "name": "コウノトリ",
+    "emoji": "🐦",
+    "descriptionKana": "とよおかで ほごされている とり。",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "28-p",
+    "name": "ひょうご カード",
+    "emoji": "🗾",
+    "descriptionKana": "ひょうごに きたよ！",
+    "prefectureCodes": [
+      "28"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  },
+  {
+    "id": "25-0",
+    "name": "ビワコオオナマズ",
+    "emoji": "🐟",
+    "descriptionKana": "びわこ すいけいに すむ おおきな なまず。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "25-1",
+    "name": "びわこ",
+    "emoji": "🌊",
+    "descriptionKana": "にほんで いちばん おおきな みずうみ。",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "25-p",
+    "name": "しが カード",
+    "emoji": "🗾",
+    "descriptionKana": "しがに きたよ！",
+    "prefectureCodes": [
+      "25"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  },
+  {
+    "id": "29-0",
+    "name": "ニホンジカ",
+    "emoji": "🦌",
+    "descriptionKana": "ならこうえんで みられる シカ。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "29-1",
+    "name": "だいぶつ",
+    "emoji": "🏯",
+    "descriptionKana": "とうだいじの おおきな ほとけさま。",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "29-p",
+    "name": "なら カード",
+    "emoji": "🗾",
+    "descriptionKana": "ならに きたよ！",
+    "prefectureCodes": [
+      "29"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  },
+  {
+    "id": "30-0",
+    "name": "みかん",
+    "emoji": "🍊",
+    "descriptionKana": "わかやまの めいさん。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "30-1",
+    "name": "ウミガメ",
+    "emoji": "🐢",
+    "descriptionKana": "わかやまの すなはまにも さんらんに くる。",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "30-p",
+    "name": "わかやま カード",
+    "emoji": "🗾",
+    "descriptionKana": "わかやまに きたよ！",
+    "prefectureCodes": [
+      "30"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  },
+  {
+    "id": "24-0",
+    "name": "イセエビ",
+    "emoji": "🦞",
+    "descriptionKana": "みえの うみの めいさん。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "24-1",
+    "name": "いがの にんじゃ",
+    "emoji": "🥷",
+    "descriptionKana": "いがは にんじゃで しられる。",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [],
+    "rarity": 2,
+    "category": "ご当地",
+    "associationType": "府県との関連",
+    "sourceId": "regional-pending"
+  },
+  {
+    "id": "24-p",
+    "name": "みえ カード",
+    "emoji": "🗾",
+    "descriptionKana": "みえに きたよ！",
+    "prefectureCodes": [
+      "24"
+    ],
+    "stationIds": [],
+    "rarity": 1,
+    "category": "とどうふけん"
+  }
+]
